@@ -33,7 +33,7 @@ jobs:
 
       - name: Setup Go
         id: go
-        uses: actions/setup-go@v6
+        uses: actions/setup-go@v6.4.0
         with:
           cache: false
           go-version-file: 'go.mod'
@@ -71,7 +71,7 @@ jobs:
 
       - name: Setup Go
         id: go
-        uses: actions/setup-go@v6
+        uses: actions/setup-go@v6.4.0
         with:
           cache: false
           go-version-file: 'go.mod'
@@ -100,7 +100,7 @@ jobs:
 
       - name: Setup Go
         id: go
-        uses: actions/setup-go@v6
+        uses: actions/setup-go@v6.4.0
         with:
           cache: false
           go-version-file: 'go.mod'
